@@ -20,4 +20,4 @@ Place your PDF at `rag-pdf/sample.pdf`.
 python app.py
 ```
 
-Then type a question, e.g. `What is this document about?`
+Then type a question, e.g. `Summarize the chapter on Making Simple Decisions`
